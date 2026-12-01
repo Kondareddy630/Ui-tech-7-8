@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+<style>
+
+
+.style1{
+
+    color:red;
+    background-color: pink;
+    padding: 10px;
+    box-shadow: 0px 4px 2px black;
+    border-left:4px solid blue;
+
+}
+
+.danger{
+    color:red;
+}
+.text-center{
+    text-align: center;
+}
+
+
+</style>
+
+</head>
+<body class="container mt-5">
+
+
+
+<h1 id="h1">Java Full Stack</h1>
+
+
+
+<p id="p1" class="danger text-center">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nam libero illum dolor explicabo consectetur dolorum molestias quo nostrum laborum possimus reiciendis labore pariatur dolores expedita assumenda vero architecto sint odit, suscipit asperiores delectus porro quos voluptate error! Nostrum, voluptate veritatis, consequatur consequuntur cum doloribus ullam voluptatibus nisi maxime magni obcaecati!</p>
+
+
+<p id="p2" class="danger">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iusto, ab velit quae deserunt officiis delectus totam, dicta eveniet itaque minus optio culpa et cum aliquid aspernatur error perspiciatis ratione placeat earum pariatur officia? Quasi ducimus excepturi inventore libero porro aliquid deserunt maxime possimus sed, consectetur eaque recusandae hic quam optio, dignissimos debitis numquam illo voluptates necessitatibus nemo repellendus molestiae odit.</p>
+
+<script>
+
+let p2=document.getElementById("p2");
+p2.classList.add("bg-info","p-4","rounded-4","shadow","border-start","border-5", );
+p2.classList.remove("border-primary","danger","rounded-4","border-start","border-5");
+
+p2.classList.toggle("danger");
+// p2.classList.toggle("danger");
+
+let r1=p2.classList.contains("danger");
+console.log(r1);
+
+let r2=p2.classList.contains("border");
+console.log(r2);
+
+
+
+//className
+
+let h1=document.getElementById("h1");
+h1.className="style1";
+
+//add the class
+let p=document.getElementById("p1");
+p.className="bg-warning p-4 rounded";
+
+//set the class
+
+let mypara=document.getElementById("p1");
+console.log(mypara.className);
+
+// classList();add,remove,contains
+
+
+</script>
+
+</body>
+</html>

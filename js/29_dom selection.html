@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Java Full Stack</title>
+</head>
+
+<body leftmargin="50px">
+
+
+<h1 id="hello">Java Full Stack</h1>
+
+<p>para1</p>
+<p>para2</p>
+<p>para3</p>
+<p>para4</p>
+
+<div class="box">
+    box1
+</div>
+
+
+<div class="box">
+    box2
+</div>
+
+<div class="box">
+    box3
+</div>
+
+<div class="box">
+    box4
+</div>
+
+
+<div>
+    <input type="checkbox" name="course" value="java">
+    <label>Java</label>
+</div>
+
+<div>
+    <input type="checkbox" name="course" value="python">
+    <label>Python</label>
+</div>
+
+<div>
+    <input type="checkbox" name="course" value="ui">
+    <label>Ui</label>
+</div>
+
+<script>
+// dom methods
+
+//querySelector()=>id,tagname,classname
+
+let a=document.querySelector("#hello");
+console.log(a);
+
+let b=document.querySelector("p");
+console.log(b);
+
+let c=document.querySelector(".box");
+console.log(c);
+
+//querySelectorAll()=>
+
+let d=document.querySelectorAll("p");
+console.log(d);
+
+let e=document.querySelectorAll(".box");
+console.log(e);
+//byname
+
+let list3=document.getElementsByName("course");
+console.log(list3);
+
+list3.forEach(function(e){
+    console.log(e);
+
+});
+
+
+
+//by id
+
+let h1=document.getElementById("hello");
+console.log(h1);
+
+
+// by Tagname
+
+let list1=document.getElementsByTagName("p");
+console.log(list1);
+console.log(list1.length);
+
+//forEach(),map()
+
+for(let i=0;i<list1.length;i++)
+{
+    console.log(list1[i]);
+}
+
+[...list1].forEach((e)=>console.log(e));
+
+Array.from(list1).map((e)=>console.log(e));
+
+// byclassName()
+
+let list2=document.getElementsByClassName("box");
+console.log(list2);
+console.log(list2.length);
+Array.from(list2).map((e)=>console.log(e));
+
+
+
+</script>
+
+</body>
+</html>

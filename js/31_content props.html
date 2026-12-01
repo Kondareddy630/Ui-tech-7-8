@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body{
+        margin-bottom: 500px;
+    
+    }
+    </style>
+    
+</head>
+<body leftmargin="50px">
+    
+
+
+
+<h1 id="heading">Java Full Stack</h1>
+
+<p id="p1"></p>
+
+<p id="p2"></p>
+
+<p id="p3"></p>
+
+<p id="p4"></p>
+
+<p id="p5">
+
+    <b>Html</b> stands hypertext <u>markup</u> <i>language</i>.
+</p>
+
+
+<p id="p6">
+
+</p>
+
+
+
+<div id="container">
+    <h3>Hello students</h3>
+    <p>Tomorrow no class</p>
+    <span style="display: none;">good night</span>
+</div>
+
+<div id="container1">
+
+</div>
+
+
+<h2 id="hello">Java Full Stack</h2>
+
+<h1 id="hai">Java Full Stack</h1>
+
+<p id="p7"> Hello !!!</p>
+
+<script>
+
+document.getElementById("p7").innerText += "Raju";
+document.getElementById("hai").outerText="Html stands for hypertext markup language";
+document.getElementById("hello").outerHTML="<p>Hello students</p>";
+
+
+let a=document.getElementById("container").innerText;
+let b=document.getElementById("container").innerHTML;
+let c=document.getElementById("container").textContent;
+
+console.log(a);
+console.log(b);
+console.log(c);
+
+
+
+//innerText,innerHTML,textContent,outerHTML,outerText
+
+let r1=document.getElementById("heading").innerText;
+console.log(r1);
+document.getElementById("p1").innerText="Hello Students";
+
+document.getElementById("p2").innerText="<b>Hello students</b>";
+
+document.getElementById("p3").innerHTML="&#8377;5000";
+
+document.getElementById("p4").innerHTML="<b><u>Good night!!</u></b>";
+
+document.getElementById("p6").innerHTML=document.getElementById("p5").innerHTML;
+
+
+
+</script>
+
+</body>
+</html>

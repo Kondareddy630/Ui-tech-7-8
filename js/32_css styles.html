@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body{
+        margin-bottom: 500px;
+    
+    }
+
+    #p3{
+        background-color: lightgreen;
+        color:green;
+        text-align: justify;
+        font-size: 20px;
+        padding: 20px;
+    }
+    </style>
+    
+</head>
+<body leftmargin="50px">
+    
+
+<h1 id="heading"></h1>
+
+<p id="p1" style="color:red;">Hello Students</p>
+
+<p id="p2" style="color:blue;text-align: justify;padding: 20px;background: lightblue;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore dolores beatae eveniet cupiditate nulla? Quos blanditiis illo beatae voluptas dolore, explicabo incidunt dolorem non nostrum exercitationem molestias magnam vel nesciunt cum aspernatur animi. Perferendis, distinctio dicta odit explicabo repellat nisi a porro officiis eum, officia, voluptas vel neque debitis quaerat?</p>
+
+<p id="p3">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Laborum, unde autem. Impedit, blanditiis quod quis ullam alias eveniet fugit aperiam dolore temporibus dolores a minima aspernatur sed culpa nobis mollitia!</p>
+
+
+<h1 id="java">Java Full Stack</h1>
+
+
+<script>
+
+//csstext
+
+let myheading=document.getElementById("java");
+console.log(myheading);
+
+myheading.style.cssText=`color:red;background-color:pink;padding:10px;box-shadow:0px 4px 1px black  `
+
+
+
+
+let p3=document.getElementById("p3");
+console.log(getComputedStyle(p3).color);
+console.log(getComputedStyle(p3).backgroundColor);
+console.log(getComputedStyle(p3).fontSize);
+
+
+
+//style,csstext,getComputedstyle()
+
+let h1=document.getElementById("heading");
+h1.innerText="Java Full Stack";
+h1.style.color="red";
+h1.style.textAlign="center";
+h1.style.backgroundColor="pink";
+h1.style.padding="10px";
+h1.style.boxShadow="4px 4px 4px black";
+
+document.getElementById("p1").style.textAlign="center";
+document.getElementById("p1").style.color="blue";
+
+//get the styles
+
+let p2=document.getElementById("p2");
+console.log(p2);
+console.log(p2.style.color);
+console.log(p2.style.textAlign);
+console.log(p2.style.backgroundColor);
+console.log(p2.style.padding);
+console.log(h1);
+
+
+
+
+</script>
+
+</body>
+</html>

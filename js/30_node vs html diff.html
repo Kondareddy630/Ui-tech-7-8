@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Java Full Stack</title>
+</head>
+
+<body leftmargin="50px">
+
+
+
+
+<p>para1</p>
+<p>para2</p>
+<p>para3</p>
+<p>para4</p>
+
+
+
+<script>
+// dom methods
+
+let list1=document.getElementsByTagName("p");
+console.log(list1.length);
+
+let list2=document.querySelectorAll("p");
+console.log(list2.length);
+
+let newpara=document.createElement("p"); //<p></p>
+newpara.innerText="Hello  i am new para";
+document.body.appendChild(newpara);
+
+
+
+console.log(list1.length);
+console.log(list2.length);
+
+list2=document.querySelectorAll("p");
+console.log(list2.length);
+
+</script>
+
+</body>
+</html>

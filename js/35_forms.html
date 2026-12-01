@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+<style>
+
+
+
+</style>
+
+</head>
+<body class="container mt-5">
+
+
+
+
+<div>
+    <input type="text" placeholder="Number1" id="t1">
+</div>
+
+<div>
+    <input type="text" placeholder="Number2" id="t2">
+</div>
+    
+<div>
+    <input type="text" placeholder="Result" id="t3">
+</div>
+
+<p id="result"></p>
+
+<button onclick="sum()">Add</button>
+
+<button>Sub</button>
+
+
+<script>
+
+function sum()
+{
+
+    let a=Number(document.getElementById("t1").value);
+    let b=Number(document.getElementById("t2").value);
+    let c=a+b;
+    document.getElementById("t3").value=c;
+    document.getElementById("result").innerText=c;
+
+}
+
+
+</script>
+
+</body>
+</html>
