@@ -71,7 +71,7 @@
             </tr>
         </thead>
 
-        <tbody>
+        <tbody id="hello">
 
         </tbody>
 
@@ -105,10 +105,30 @@ document.getElementById("sname").value="";
 document.getElementById("scourse").value="";
 document.getElementById("sfees").value="";
 
-
+displayData();
 
 });
 
+
+function displayData(){
+
+document.getElementById("hello").innerHTML="";
+
+    students.forEach((s)=>{
+
+document.getElementById("hello").innerHTML += `
+   
+   <tr>
+     <td>${s.sid}</td>
+     <td>${s.name}</td>
+     <td>${s.course}</td>
+     <td>${s.fees}</td>
+   </tr>
+
+`
+    })
+
+}
 
 
 

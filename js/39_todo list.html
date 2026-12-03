@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+<style>
+
+
+
+</style>
+
+</head>
+<body class="container mt-5">
+
+
+
+<input type="text" placeholder="Type Course Here" id="t1">
+<p id="msg"></p>
+<button id="btn1">Add Course</button>
+
+<ul id="list1">
+
+</ul>
+
+<script>
+
+    let input=document.getElementById("t1");
+
+    document.getElementById("btn1").addEventListener("click",function(){
+
+
+    if(input.value.trim()=="")
+    {
+        document.getElementById("msg").innerText="Pls Enter Course";
+        document.getElementById("msg").style.color="red";
+
+        return;
+
+    }
+
+
+let li=document.createElement("li");
+li.innerText=input.value;
+
+let button=document.createElement("button");
+button.innerText="Delete";
+
+button.onclick=function(){
+    button.parentElement.remove();
+}
+
+li.appendChild(button);
+
+document.getElementById("list1").appendChild(li);
+
+input.value="";
+
+
+    })
+
+</script>
+
+
+
+</body>
+</html>

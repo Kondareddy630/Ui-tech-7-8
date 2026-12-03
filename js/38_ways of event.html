@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+<style>
+
+
+
+</style>
+
+</head>
+<body class="container mt-5">
+
+
+<button onclick="sayHtml()">Html</button>  
+
+<button id="btn2">Css</button>
+
+<button id="btn3">Js</button>
+
+<p id="p1"></p>
+
+
+
+<script>
+
+//event handlers
+function sayHtml()
+{
+    document.getElementById("p1").innerText="Html stands for hypertext markup language";
+
+}
+
+
+//dom property
+
+document.getElementById("btn2").onclick=function(){
+    document.getElementById("p1").innerText="Cascading style sheet";
+}
+
+document.getElementById("btn2").onclick=function(){
+    document.getElementById("p1").innerText="Hello students";
+}
+
+//eventListeners()
+
+document.getElementById("btn3").addEventListener("click",function(){
+    document.getElementById("p1").innerText="Hello students good night!!!";
+});
+
+
+document.getElementById("btn3").addEventListener("dblclick",function(){
+    document.getElementById("p1").innerText="Pls do practice........";
+
+});
+
+
+</script>
+
+
+
+</body>
+</html>

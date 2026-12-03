@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+<style>
+
+.ans{
+    display: none;
+}
+
+.active{
+    display: block;
+}
+</style>
+
+</head>
+<body class="container mt-5">
+
+
+
+<div class="bg-dark text-white p-2 question" >
+    <h3>What is Html</h3>
+</div>
+<div class="bg-info p-2 ans">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus culpa quas modi quod debitis sequi quibusdam fugiat, nulla maiores, placeat ipsum doloribus harum ullam perferendis non praesentium. Sapiente ipsum fugiat recusandae, facere alias nesciunt nostrum placeat culpa, natus, pariatur velit?</p>
+</div>
+
+
+<div class="bg-dark text-white p-2 mt-1 question">
+    <h3>What is Css</h3>
+</div>
+<div class="bg-info p-2 ans">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus culpa quas modi quod debitis sequi quibusdam fugiat, nulla maiores, placeat ipsum doloribus harum ullam perferendis non praesentium. Sapiente ipsum fugiat recusandae, facere alias nesciunt nostrum placeat culpa, natus, pariatur velit?</p>
+</div>
+
+<div class="bg-dark text-white p-2 mt-1 question">
+    <h3>What is Js</h3>
+</div>
+<div class="bg-info p-2 ans">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus culpa quas modi quod debitis sequi quibusdam fugiat, nulla maiores, placeat ipsum doloribus harum ullam perferendis non praesentium. Sapiente ipsum fugiat recusandae, facere alias nesciunt nostrum placeat culpa, natus, pariatur velit?</p>
+</div>
+
+
+
+
+
+<script>
+    
+    let questions=document.querySelectorAll(".question");
+
+    questions.forEach(function(que){
+    
+        que.addEventListener("click",function(){
+             let ans=que.nextElementSibling;
+
+             ans.classList.toggle("active");
+
+        })
+
+    })
+    
+
+
+</script>
+
+
+
+</body>
+</html>
