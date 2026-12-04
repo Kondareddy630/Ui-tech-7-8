@@ -1,66 +1,18 @@
-<!DOCTYPE html>
-<html>
-<head>
+<h2 id="like">♡</h2>
 
-
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
-
-<style>
-
-
-
-</style>
-
-</head>
-<body class="container mt-5">
-
-
-<img src="../images/food10.jpg" width="200px" height="200px" id="img1">
-
-
-<img src="../images/pizz4.jpg" width="200px" height="200px" id="img2">
-
-
-<p id="p1">Hello Students</p>
-
-<button id="btn3">Update</button>
+<button onclick="likePost()">Like</button>
 
 <script>
+let liked = false;
 
-document.getElementById("btn3").addEventListener("click",function(){
-    let p=document.getElementById("p1");
+function likePost() {
+    liked = !liked;
 
-    let newText=prompt("enter new content");
-
-if(newText!==null  && newText !=="")
-{
-  p.innerText=newText;
+    if (liked) {
+        document.getElementById("like").innerHTML = "❤️";
+    }
+    else {
+        document.getElementById("like").innerHTML = "♡";
+    }
 }
-
-
-
-})
-    
-
-document.getElementById("img1").addEventListener("dblclick",function(){
-
-this.style.transform="scale(2,2)";
-this.style.transition="all 1s linear";
-});
-
-
-
-document.getElementById("img2").addEventListener("dblclick",function(){
-
-    this.setAttribute("src","../images/pizza3.jpg");
-
-});
-
 </script>
-
-
-
-</body>
-</html>
