@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+<style>
+
+
+
+</style>
+
+</head>
+<body class="container mt-5">
+
+
+    <h2>Student Data</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae inventore dolore esse, minus quibusdam deserunt dolorem rerum culpa sunt eveniet eligendi architecto incidunt maiores eos facilis dolorum odit officiis? Praesentium possimus expedita maxime fuga mollitia consequuntur. Nihil mollitia delectus consequatur eaque ad, blanditiis voluptas beatae repudiandae voluptates dolor et explicabo!</p>
+
+    <div>
+       <button class="btn btn-danger" id="asc">A-Z</button>
+       <button class="btn btn-success" id="desc">Z-A</button>
+    </div>
+
+    <div class="row">
+
+        <div class="col-3">
+
+            <select class="form-select" id="course">
+                <option>Choose Course</option>
+                <option>All</option>
+                <option>Java</option>
+                <option>Python</option>
+                <option>Ui</option>
+            </select>
+        </div>
+
+
+         <div class="col-9">
+
+            <table class="table table-bordered shadow table-striped">
+
+                <thead>
+                    <tr>
+                        <th>Id</th>
+                        <th>Name</th>
+                        <th>Course</th>
+                        <th>Fees</th>
+                    </tr>
+                </thead>
+
+
+            <tbody id="hello">
+
+            </tbody>
+
+            </table>
+
+           
+
+        </div>
+
+    </div>
+
+
+
+<script>
+
+
+let students=[
+
+{sid:101,name:"a",course:"java",fees:9000},
+{sid:102,name:"b",course:"python",fees:7000},
+{sid:103,name:"c",course:"ui",fees:7000},
+{sid:104,name:"d",course:"java",fees:5000},
+{sid:105,name:"e",course:"java",fees:4000},
+{sid:106,name:"f",course:"ui",fees:1000},
+{sid:107,name:"g",course:"java",fees:8000},
+{sid:108,name:"h",course:"python",fees:2500},
+
+
+
+]
+
+function displayData(mystudents)
+{
+
+    document.getElementById("hello").innerHTML ="";
+
+    mystudents.map(function(s){
+
+     document.getElementById("hello").innerHTML +=  `
+        <tr>
+            <td>${s.sid}</td>
+            <td>${s.name}</td>
+            <td>${s.course}</td>
+            <td>${s.fees}</td>
+        </tr>
+        
+        `
+
+    })
+
+}
+
+displayData(students);
+
+
+function filterData(){
+
+    document.getElementById("course").addEventListener("change",function(){
+        let selectedCourse=this.value.toLowerCase();
+
+if(selectedCourse==="all")
+{
+
+    displayData(students);
+}
+else{
+
+    let filteredStudents=students.filter(function(s){
+           return s.course.toLowerCase()===selectedCourse;
+
+        });
+
+        displayData(filteredStudents);
+
+}      
+        
+
+
+    })
+    
+}
+
+filterData();
+
+
+function asc()
+{
+
+   let aftersoft= students.sort((a,b)=>a.fees-b.fees);
+   displayData(aftersoft);
+}
+
+
+document.getElementById("asc").addEventListener("click",asc);
+
+
+
+function desc()
+{
+
+   let aftersoft= students.sort((a,b)=>b.fees-a.fees);
+   displayData(aftersoft);
+}
+
+
+document.getElementById("desc").addEventListener("click",desc);
+
+
+</script>
+
+
+
+</body>
+</html>
