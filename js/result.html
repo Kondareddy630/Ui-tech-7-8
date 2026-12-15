@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+</head>
+<body>
+    
+
+
+
+
+<script>
+
+
+let result=new Promise((resolve,reject)=>{
+
+let marks=41;
+
+if(marks>=35)
+{
+resolve("Student is passed!!");
+}
+
+else{
+
+   reject("Student is Fail");
+}
+
+
+});
+
+console.log(result);
+
+
+result.then(function(result){
+
+   console.log(result);
+}).catch(function(result){
+
+   console.log(result);
+}).finally(function(){
+   console.log("Good luck!!!");
+})
+
+</script>
+
+</body>
+</html>

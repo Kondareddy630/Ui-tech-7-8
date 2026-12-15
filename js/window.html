@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+</head>
+<body>
+    
+
+<p id="p1"></p>
+
+<button onclick="dispaly()">Show All Messages</button>
+
+<button onclick="cancel()">Cancel Css</button>
+
+<h2 id="h2"></h2>
+
+<h2 id="h3"></h2>
+
+
+<p id="timer"></p>
+
+<script>
+
+let count=10;
+
+setInterval(()=>{
+
+if(count>0)
+{
+    count--;
+    document.getElementById("timer").innerText=count;
+}
+
+else{
+    
+    count==0;
+    document.getElementById("timer").innerText="🏏 Let's Play"
+}
+
+},1000)
+
+
+var timer;
+
+function dispaly()
+{
+
+
+  
+ setTimeout(sayHtml,2000);
+ timer=setTimeout(sayCss,5000);
+ setTimeout(sayJs,9000);
+
+}
+
+function cancel()
+{
+    clearTimeout(timer);
+}
+
+function sayHtml()
+{
+    document.getElementById("p1").innerText="Hypertext markup language";
+}
+
+function sayCss()
+{
+    document.getElementById("p1").innerText="Cascading Style Sheet";
+}
+
+
+
+function sayJs()
+{
+    document.getElementById("p1").innerText="Add the functionality to the webpage";
+}
+
+
+// alert()
+
+// alert("Hello students");
+// window.alert("hello students");
+
+
+//confirm()
+
+
+// let message=confirm("Are you want delete the record?");
+
+// if(message==true)
+// {
+//     alert("Record is deleted!!!");
+// }
+
+// else{
+//     alert("Not delete!!");
+// }
+
+
+// prompt()
+
+// let age=prompt("Enter your age");
+// alert(age);
+
+
+//
+
+//Timer functions
+
+
+//setTimeOut()
+
+
+// console.log("hello students");
+
+
+// setTimeout(()=>{
+//  console.log("hello students");
+// },5000);
+
+
+
+// setInterval(()=>{
+//     document.writeln("hello");
+// },1000);
+
+
+function dispalyTime()
+{
+
+    let time=new Date().toLocaleTimeString('en-in',{timeZone:"Asia/Kolkata"});
+    document.getElementById("h2").innerText=time;
+
+}
+
+setInterval(dispalyTime,1000);
+
+
+
+function dispalyTime1()
+{
+
+    let time=new Date().toLocaleTimeString('en-us',{timeZone:"America/New_York"});
+    document.getElementById("h3").innerText=time;
+
+}
+
+setInterval(dispalyTime1,1000);
+
+</script>
+
+</body>
+</html>

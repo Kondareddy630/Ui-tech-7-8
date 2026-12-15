@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    
+</head>
+<body class="container mt-5">
+    
+<div class="row" id="hello">
+
+</div>
+
+
+
+
+<script>
+
+fetch("https://fakestoreapi.com/products")
+.then((response)=>response.json())
+.then((products)=>{
+
+
+    products.map((p)=>
+
+    document.getElementById("hello").innerHTML += `
+
+    <div class="col-lg-3">
+
+        <div class="card mt-2 shadow">
+            <img src=${p.image} height="200px">
+            <div class="card-header">
+                <h5 class="text-capitalize">${p.category}</h5>
+            </div>
+
+             <div class="card-body">
+               
+                <dt>Title</dt>
+                <dd>${p.title}</dd>
+
+                <dt>Rating</dt>
+                <dd class="badge bg-success">${p.rating.rate}</dd>
+                
+            </div>
+        </div>
+
+    </div>
+
+    
+    
+    `
+
+)
+    
+})
+.catch((error)=>console.log(error));
+   
+</script>
+
+</body>
+</html>

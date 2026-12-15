@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+<style>
+
+
+
+</style>
+
+</head>
+<body class="container mt-5">
+
+
+
+<div>
+    <input type="text" placeholder="amount" id="t1"><br>
+    
+</div>
+
+
+<div>
+<input type="text" placeholder="Years" id="t2"><br>
+
+</div>
+
+<div>
+<input type="text" placeholder="Rate of Interest" id="t3"><br>
+
+</div>
+
+
+
+<p id="output"></p>
+
+<button onclick="calculate()">Calculate</button>
+
+<script>
+
+
+function calculate(){
+
+    let p = Number(document.getElementById("t1").value);
+
+    let n = Number(document.getElementById("t2").value) * 12;
+
+    let r = Number(document.getElementById("t3").value) / 12 / 100;
+
+    let loanamount = (p * r * Math.pow(1+r,n)) /
+                     (Math.pow(1+r,n)-1);
+
+    document.getElementById("output").innerText =
+        "Monthly EMI: " + loanamount.toFixed(0);
+
+}
+
+
+</script>
+
+
+
+</body>
+</html>

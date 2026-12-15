@@ -20,6 +20,9 @@
     <h2>Student Data</h2>
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae inventore dolore esse, minus quibusdam deserunt dolorem rerum culpa sunt eveniet eligendi architecto incidunt maiores eos facilis dolorum odit officiis? Praesentium possimus expedita maxime fuga mollitia consequuntur. Nihil mollitia delectus consequatur eaque ad, blanditiis voluptas beatae repudiandae voluptates dolor et explicabo!</p>
 
+    <input type="text" placeholder="Search data by course" class="form-control m-2 shadow" id="search1">
+
+
     <div>
        <button class="btn btn-danger" id="asc">A-Z</button>
        <button class="btn btn-success" id="desc">Z-A</button>
@@ -109,57 +112,72 @@ function displayData(mystudents)
 displayData(students);
 
 
-function filterData(){
+document.getElementById("search1").addEventListener("input",function(){
 
-    document.getElementById("course").addEventListener("change",function(){
-        let selectedCourse=this.value.toLowerCase();
+    let selectedcourse=this.value.toLowerCase();
+ 
 
-if(selectedCourse==="all")
-{
+    let filterData=students.filter((s)=>{
+        
+        return s.course.toLowerCase().includes(selectedcourse)
 
-    displayData(students);
-}
-else{
+    })
 
-    let filteredStudents=students.filter(function(s){
-           return s.course.toLowerCase()===selectedCourse;
+    displayData(filterData);
 
-        });
+})
 
-        displayData(filteredStudents);
+// function filterData(){
 
-}      
+//     document.getElementById("course").addEventListener("change",function(){
+//         let selectedCourse=this.value.toLowerCase();
+
+// if(selectedCourse==="all")
+// {
+
+//     displayData(students);
+// }
+// else{
+
+//     let filteredStudents=students.filter(function(s){
+//            return s.course.toLowerCase()===selectedCourse;
+
+//         });
+
+//         displayData(filteredStudents);
+
+// }      
         
 
 
-    })
+//     })
     
-}
+// }
 
-filterData();
-
-
-function asc()
-{
-
-   let aftersoft= students.sort((a,b)=>a.fees-b.fees);
-   displayData(aftersoft);
-}
+// filterData();
 
 
-document.getElementById("asc").addEventListener("click",asc);
+// function asc()
+// {
+
+//    let aftersoft= students.sort((a,b)=>a.fees-b.fees);
+//    displayData(aftersoft);
+// }
+
+
+// document.getElementById("asc").addEventListener("click",asc);
 
 
 
-function desc()
-{
+// function desc()
+// {
 
-   let aftersoft= students.sort((a,b)=>b.fees-a.fees);
-   displayData(aftersoft);
-}
+//    let aftersoft= students.sort((a,b)=>b.fees-a.fees);
+//    displayData(aftersoft);
+// }
 
 
-document.getElementById("desc").addEventListener("click",desc);
+// document.getElementById("desc").addEventListener("click",desc);
 
 
 </script>
